@@ -108,19 +108,6 @@ A full-stack personal finance application designed to simplify expense tracking 
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=muskan-202&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muskan-202&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=muskan-202&theme=tokyonight&hide_border=true" />
-</p>
-
 ## 📈 Contribution Activity
 
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=muskan-202&theme=tokyo-night&hide_border=true)](https://github.com/muskan-202)
