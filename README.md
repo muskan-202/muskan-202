@@ -4,13 +4,7 @@
 <h3 align="center">
 💻Developer | AI & ML Enthusiast | Open Source Contributor
 </h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+Undergraduate;Full+Stack+Developer;AI+and+ML+Enthusiast;Hackathon+Winner;Always+Learning+New+Technologies" alt="Typing SVG" />
-</p>
-
 ---
-
 ## 👩‍💻 About Me
 
 I'm a Computer Science undergraduate at Indira Gandhi Delhi Technical University for Women (IGDTUW), passionate about building intelligent, scalable, and user-centric applications.
