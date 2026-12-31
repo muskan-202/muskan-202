@@ -104,16 +104,7 @@ A full-stack personal finance application designed to simplify expense tracking 
 - Agentic AI and Intelligent Agents
 - Data Structures and Algorithms
 - Full Stack Development
-  
-
 ---
-
-## 📈 Contribution Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=muskan-202&theme=tokyo-night&hide_border=true)](https://github.com/muskan-202)
-
----
-
 ## 🤝 Let's Connect
 
 <p align="center">
