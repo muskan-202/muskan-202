@@ -7,8 +7,6 @@
 ---
 ## 👩‍💻 About Me
 
-I'm a Computer Science undergraduate at Indira Gandhi Delhi Technical University for Women (IGDTUW), passionate about building intelligent, scalable, and user-centric applications.
-
 - 🎓 Pursuing B.Tech in Computer Science & Engineering.
 - 💻 Interested in Full Stack Development, AI and Machine Learning.
 - 🌱 Currently exploring Generative AI and Agentic AI.
